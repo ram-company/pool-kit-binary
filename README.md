@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **Retired.** This repository holds an old binary release of PoolKit (0.3.0) and its API, which no longer exist. PoolKit is now open at [ram-company/pool-kit](https://github.com/ram-company/pool-kit): start at [docs.pool.day](https://docs.pool.day). Do not add this package.
+
 # PoolKit for iOS
 
 Give your app the context in a person's camera roll: the products, places,
